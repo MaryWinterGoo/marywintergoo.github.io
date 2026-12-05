@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<title>Photographs ✦ Mariia Zimina</title>
+<meta name="description" content="Photographs by Mariia Zimina: cities, nature and quiet moments, taken on walks.">
+<link rel="canonical" href="https://marywinter.photos/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://marywinter.photos/">
+<meta property="og:title" content="Mariia Zimina — Photographs taken on walks">
+<meta property="og:description" content="Photographs by Mariia Zimina: cities, nature and quiet moments, taken on walks.">
+<meta property="og:image" content="https://marywinter.photos/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="stylesheet" href="styles.css">
+<script defer src="https://cloud.umami.is/script.js" data-website-id="5ff6b73a-45f5-4ea1-b7b9-4ad0b0309263" data-domains="marywinter.photos,marywintergoo.github.io" data-auto-track="false"></script>
+</head>
+<body>
+
+<header class="intro">
+  <a class="name" href="#">Mariia Zimina</a>
+  <p class="what">Photographs taken on walks</p>
+  <nav><a href="#about">About me</a></nav>
+  <p class="where">Lisbon, Portugal<span class="mail"><br><a href="mailto:hi@marywinter.design">hi@marywinter.design</a></span></p>
+</header>
+
+<div class="corner">
+  <nav class="tags" id="tags" aria-label="Filter by genre"></nav>
+  <a class="ov-open" id="ovOpen" href="#all">
+    <svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M1.5 1.5h3v3h-3zM7.5 1.5h3v3h-3zM1.5 7.5h3v3h-3zM7.5 7.5h3v3h-3z" fill="none" stroke="currentColor" stroke-width="1"/></svg>
+    <span>Explore</span>
+  </a>
+</div>
+
+<main class="feed" id="feed">
+  <section class="cat" aria-labelledby="curTitle">
+    <header class="cat-h in">
+      <h2 class="label" id="curTitle">All</h2>
+      <p id="curNote"></p>
+    </header>
+    <div class="stack" id="stack"></div>
+  </section>
+</main>
+
+<div class="ab" id="about" hidden tabindex="-1" role="dialog" aria-modal="true" aria-labelledby="about-h">
+<div class="ab-bar">
+  <h2 class="label ab-title" id="about-h">About</h2>
+  <button class="close" id="abBack" type="button" aria-label="Close">
+    <svg viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><path d="M11 11 L21 21 M21 11 L11 21" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+  </button>
+</div>
+<section class="about" aria-labelledby="about-h">
+  <div class="about-body">
+    <div class="polaroid">
+      <img class="me" src="assets/polaroid.png" alt="Mariia Zimina, polaroid portrait" width="905" height="1037" decoding="async">
+      <img class="tape" src="assets/tape.png" alt="" width="658" height="238" decoding="async">
+    </div>
+    <div class="story">
+      <p>I take photos on walks. When I need to think something through or just rest, I go out and watch the world around me: birds, trees, the light.</p>
+      <p>Observing often nudges me towards an idea, even an abstract one, and that’s when I take a photo. Many of them end up on my <a href="https://www.instagram.com/marywintergoo/" target="_blank" rel="noopener">Instagram</a>.</p>
+      <p>Since I moved to Europe I’ve been able to travel much more. I love walking around new cities and taking them in, and brutalist architecture holds a special place for me.</p>
+      <p>By day I’m a product designer. Photography gives me a library of visual approaches that I later bring into my design work.</p>
+      <dl class="cv">
+        <div><dt>2025</dt><dd>iPhone Photography Awards, Honorable Mention in Landscape</dd></div>
+        <div><dt>Exhibition</dt><dd>In 2025 one of my photos was on show at a café in Lisbon that hosts a new art exhibition every month</dd></div>
+        <div><dt>Cameras</dt><dd>iPhone, Google Pixel, Sony Alpha</dd></div>
+      </dl>
+
+      <div class="award" id="award">
+        <figure class="aw-photo" id="awPhoto" hidden><img alt=""><figcaption></figcaption></figure>
+        <a class="aw-info" href="https://ippawards.com/" target="_blank" rel="noopener" aria-label="iPhone Photography Awards 2025, Honorable Mention in Landscape">
+          <img src="assets/ippa-award.png" alt="" width="215" height="158">
+          <span class="aw-t">Honorable Mention</span>
+          <span class="aw-s">Landscape<br>iPhone Photography Awards 2025</span>
+        </a>
+      </div>
+
+      <div class="reach">
+        <h3 class="label">Prints &amp; exhibitions</h3>
+        <p>If you’d like to buy one of my works or a framed print, or you’re interested in partnering on an exhibition, write to me.</p>
+        <div class="reach-row">
+          <button class="pill" id="copyMail" type="button" data-mail="hi@marywinter.design" aria-describedby="copyNote">
+            <span class="mail-text">hi@marywinter.design</span>
+            <svg class="ic ic-copy" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><rect x="5.5" y="5.5" width="8" height="8" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M10.5 5.5V4A1.5 1.5 0 0 0 9 2.5H4A1.5 1.5 0 0 0 2.5 4v5A1.5 1.5 0 0 0 4 10.5h1.5" fill="none" stroke="currentColor" stroke-width="1.3"/></svg>
+            <svg class="ic ic-check" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+          </button>
+        </div>
+        <p class="copy-note" id="copyNote" aria-live="polite"></p>
+      </div>
+    </div>
+  </div>
+</section>
+</div>
+
+<footer class="foot" id="contact">
+  <div class="foot-in">
+    <p>For exhibitions &amp; prints</p>
+    <a href="mailto:hi@marywinter.design">hi@marywinter.design</a>
+  </div>
+</footer>
+
+<div class="ov" id="ov" hidden tabindex="-1" role="dialog" aria-modal="true" aria-labelledby="ov-h">
+  <div class="ov-field" id="ovField"></div>
+
+  <div class="ab-bar ov-bar">
+    <h2 class="label ab-title" id="ov-h">Explore</h2>
+    <button class="close" id="ovClose" type="button" aria-label="Close">
+      <svg viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><path d="M11 11 L21 21 M21 11 L11 21" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+    </button>
+  </div>
+</div>
+
+<div class="lb" id="lb" hidden tabindex="-1" role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <div class="lb-stage" id="lbStage"><img id="lbImg" alt=""></div>
+  <div class="lb-bar">
+    <p id="lbCap"></p>
+    <span id="lbNum" class="num"></span>
+    <div class="lb-nav">
+      <button id="lbPrev" type="button" aria-label="Previous photo"><svg viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><path d="M23 16 H9 M14.5 10.5 L9 16 L14.5 21.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
+      <button id="lbNext" type="button" aria-label="Next photo"><svg viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><path d="M9 16 H23 M17.5 10.5 L23 16 L17.5 21.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
+      <button id="lbClose" type="button" aria-label="Close"><svg viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><path d="M11 11 L21 21 M21 11 L11 21" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
+    </div>
+  </div>
+</div>
+
+<div class="cur" id="cur" aria-hidden="true"><span>View</span></div>
+
+<script src="photos.js"></script>
+<script src="sounds.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
